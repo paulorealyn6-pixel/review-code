@@ -1,0 +1,24 @@
+# grade_system.py
+
+def get_grade(score):
+if score >= 90:
+return "A"
+elif score >= 80:
+return "B"
+elif score >= 70:
+return "C"
+elif score >= 60:
+return "D"
+else:
+return "F"
+
+# Example usage
+students = {
+"Alice": 95,
+"Bob": 82,
+"Charlie": 67,
+"Diana": 54
+}
+
+for name, score in students.items():
+print(f"{name}: {score} -> {get_grade(score)}")
